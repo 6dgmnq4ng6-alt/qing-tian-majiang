@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>私人麻将房</title>
+    <style>
+        body { font-family: Arial; text-align: center; padding-top: 50px; }
+        button { padding: 15px 30px; font-size: 18px; margin: 10px; }
+    </style>
+</head>
+<body>
+    <h1>欢迎来到私人麻将房</h1>
+    <p>点击下方按钮创建房间，邀请朋友加入</p>
+    <button onclick="createRoom()">创建房间</button>
+    <button onclick="joinRoom()">加入房间</button>
+    <script>
+        function createRoom() {
+            alert("房间创建成功！把链接发给朋友一起玩~");
+        }
+        function joinRoom() {
+            alert("请输入房间号");
+        }
+    </script>
+</body>
+</html>
